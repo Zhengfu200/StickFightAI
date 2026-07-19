@@ -13,7 +13,7 @@ pip install -r requirements.txt
 pip install -e .
 ~~~
 
-确认 GPU：python -c "import torch; print(torch.cuda.is_available())"。Ultralytics 采用 AGPL-3.0 / Enterprise 双许可证；使用前请确认你的最终用途符合其许可证。
+确认 GPU：python -c "import torch; print(torch.cuda.is_available())"。
 
 ## 2. 采集与标注
 
@@ -47,7 +47,7 @@ python -m stickfight_ai.runtime --window-title "Stick Fight" --weights models/be
 Invoke-RestMethod http://127.0.0.1:8765/latest
 ~~~
 
-程序显示点击穿透的透明框，并只监听 127.0.0.1:8765。响应中的 bbox_xyxy 与 center_xy 均相对游戏客户区左上角；center_norm 在 0–1 范围。窗口不存在、最小化或模型推理异常时，targets 会清空，status 会反映当前错误，绝不会返回旧坐标。
+程序显示点击穿透的透明框，并只监听 127.0.0.1:8765。响应中的 bbox_xyxy 与 center_xy 均相对游戏客户区左上角；center_norm 在 0–1 范围。
 
 ## 5. 验证
 
