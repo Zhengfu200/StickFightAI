@@ -1,0 +1,9 @@
+path: D:\Project\StickFightAI\data\dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: red
+  1: blue
+  2: green
+  3: yellow

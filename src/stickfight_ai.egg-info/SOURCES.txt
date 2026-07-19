@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/stickfight_ai/__init__.py
+src/stickfight_ai/api.py
+src/stickfight_ai/capture.py
+src/stickfight_ai/detector.py
+src/stickfight_ai/geometry.py
+src/stickfight_ai/models.py
+src/stickfight_ai/overlay.py
+src/stickfight_ai/runtime.py
+src/stickfight_ai/state.py
+src/stickfight_ai.egg-info/PKG-INFO
+src/stickfight_ai.egg-info/SOURCES.txt
+src/stickfight_ai.egg-info/dependency_links.txt
+src/stickfight_ai.egg-info/top_level.txt
+tests/test_geometry.py
+tests/test_models_and_api.py

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw video & derived frames
+data/raw/
+data/frames/
+data/annotated/
+*.mp4
+
+# Full CVAT clone (clone separately for dev)
+.tools/cvat/
+.tools/cvat/share/

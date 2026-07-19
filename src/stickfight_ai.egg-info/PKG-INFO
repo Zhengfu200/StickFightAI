@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: stickfight-ai
+Version: 0.1.0
+Summary: Local real-time Stick Fight player detection
+Requires-Python: <3.14,>=3.10
